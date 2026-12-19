@@ -1,1 +1,1 @@
-Log sential is a security-focused project designed to monitor,analyze ,helps track system  activities,and identify suspicious activites 
+Log Sentinel is a log monitoring and analysis project that helps track system activities, manage log files, and identify suspicious activities. It aims to improve system security through simple and effective log monitoring.
